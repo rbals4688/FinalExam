@@ -11,7 +11,10 @@
 대시보드, 사업장 관리, 계약, 근무기록, 급여 검증 화면과 CSS를 사용한다.
 
 ## 관련 산출물
-[App.tsx](../../web/src/App.tsx), [App.css](../../web/src/App.css), [대시보드](../../web/src/pages/DashboardPage.tsx)
+[App.tsx](../web/src/App.tsx), [App.css](../web/src/App.css), [대시보드](../web/src/pages/DashboardPage.tsx)
 
 ## 확인 상태
 최종 화면을 근거로 정리했으며 해당 주차 당시 구현 상태는 미확인.
+
+
+

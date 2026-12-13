@@ -11,7 +11,10 @@ AI를 개발 보조 도구로 활용하고 결과를 검토하는 방식으로 �
 첫 프롬프트에는 요구사항 확인, 환경 점검, 단계별 구현, 테스트 및 결과 설명을 요청하도록 작성되어 있다.
 
 ## 관련 산출물
-[FIRST_PROMPT.md](../../FIRST_PROMPT.md), [AGENTS.md](../../AGENTS.md)
+[FIRST_PROMPT.md](../FIRST_PROMPT.md), [AGENTS.md](../AGENTS.md)
 
 ## 확인 상태
 해당 주차 당시 별도 실행·커밋은 확인되지 않았다.
+
+
+

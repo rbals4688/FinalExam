@@ -11,7 +11,10 @@
 2026-12-07 주간 근무기록, 월간 조회, 시급제 급여 및 실제 지급액 비교와 입력 검증을 추가했다.
 
 ## 관련 산출물
-[WorkLogPage](../../web/src/pages/WorkLogPage.tsx), [PayrollPage](../../web/src/pages/PayrollPage.tsx), [계산 함수](../../web/src/domain/workPay.ts), [개발기록](../../docs/개발기록.md)
+[WorkLogPage](../web/src/pages/WorkLogPage.tsx), [PayrollPage](../web/src/pages/PayrollPage.tsx), [계산 함수](../web/src/domain/workPay.ts), [개발기록](../docs/개발기록.md)
 
 ## 확인 상태
 실제 변경일은 2026-12-07이며 11주차 커밋을 뜻하지 않는다.
+
+
+

@@ -11,7 +11,10 @@
 최종 제출판은 React, TypeScript, Vite 기반이다. `cd web`, `npm ci`, `npm run dev`로 실행하며 `npm test`와 `npm run build`로 검사한다.
 
 ## 관련 산출물
-[실행안내](../../실행안내.md), [package.json](../../web/package.json)
+[실행안내](../실행안내.md), [package.json](../web/package.json)
 
 ## 확인 상태
 2026-12-13 사용자 PC에서 로컬 대시보드 실행을 확인했다. 해당 주차 당시 실행은 미확인.
+
+
+

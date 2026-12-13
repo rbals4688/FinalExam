@@ -11,7 +11,10 @@
 설계안은 화면별 요구사항과 도메인 모델을 대응시키고, 계산 경계를 UI와 분리한다.
 
 ## 관련 산출물
-[설계안](../../docs/ShiftLog_설계안.md), [도메인 타입](../../web/src/types/domain.ts), [계산 경계](../../web/src/domain/payrollBoundary.ts)
+[설계안](../docs/ShiftLog_설계안.md), [도메인 타입](../web/src/types/domain.ts), [계산 경계](../web/src/domain/payrollBoundary.ts)
 
 ## 확인 상태
 최종 코드 구조를 근거로 정리했으며 해당 주차 당시 작성 시점은 미확인.
+
+
+

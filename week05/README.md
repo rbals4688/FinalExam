@@ -11,7 +11,10 @@
 사업장별 데이터를 분리하고 브라우저 localStorage에 저장한다. 서버 인증 및 동기화는 이번 제출판에서 구현하지 않았다.
 
 ## 관련 산출물
-[사업장 저장](../../web/src/services/workplaceStore.ts), [계약 저장](../../web/src/services/contractStore.ts), [근무 저장](../../web/src/services/workLogStore.ts)
+[사업장 저장](../web/src/services/workplaceStore.ts), [계약 저장](../web/src/services/contractStore.ts), [근무 저장](../web/src/services/workLogStore.ts)
 
 ## 확인 상태
 현재 코드에서 확인한 구조이며 해당 주차 당시 구현·저장 테스트는 미확인.
+
+
+

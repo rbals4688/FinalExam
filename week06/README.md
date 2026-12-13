@@ -11,7 +11,10 @@
 Supabase 스키마 설계는 보존하되 실제 인증·동기화는 제출판에 포함하지 않는다.
 
 ## 관련 산출물
-[DB 스키마](../../supabase/migrations/0001_initial_schema.sql), [연동 모듈](../../web/src/lib/supabase.ts), [PRD](../../PRD.md)
+[DB 스키마](../supabase/migrations/0001_initial_schema.sql), [연동 모듈](../web/src/lib/supabase.ts), [PRD](../PRD.md)
 
 ## 확인 상태
 해당 주차의 비동기 실습 및 서버 연동 실행 증거는 없다.
+
+
+

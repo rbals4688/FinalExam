@@ -11,7 +11,10 @@
 대시보드는 활성 사업장, 계약 상태, 근무기록 및 급여 검증 이동 기능과 로컬 저장 안내를 제공한다.
 
 ## 관련 산출물
-[전체 PRD](../../docs/ShiftLog_PRD_전체요구사항.md), [수업용 PRD](../../PRD.md), [DashboardPage](../../web/src/pages/DashboardPage.tsx)
+[전체 PRD](../docs/ShiftLog_PRD_전체요구사항.md), [수업용 PRD](../PRD.md), [DashboardPage](../web/src/pages/DashboardPage.tsx)
 
 ## 확인 상태
 기존 React 레이아웃을 보존한 작업 기록에 근거함.
+
+
+
