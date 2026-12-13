@@ -1,0 +1,72 @@
+TAP version 13
+# (node:891) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: T01 정상: 09:00~18:00, 휴게 60분 → 480분 / 82,560원
+ok 1 - T01 정상: 09:00~18:00, 휴게 60분 → 480분 / 82,560원
+  ---
+  duration_ms: 1.02925
+  type: 'test'
+  ...
+# Subtest: T02 오류: 동일 출퇴근, 휴게 600분 → 거부
+ok 2 - T02 오류: 동일 출퇴근, 휴게 600분 → 거부
+  ---
+  duration_ms: 0.388003
+  type: 'test'
+  ...
+# Subtest: T03 경계: 출퇴근 동일 및 잘못된 시간 거부
+ok 3 - T03 경계: 출퇴근 동일 및 잘못된 시간 거부
+  ---
+  duration_ms: 0.269669
+  type: 'test'
+  ...
+# Subtest: T04 야간: 22:00~06:00 무휴게 → 480분, 야간가산 41,280원
+ok 4 - T04 야간: 22:00~06:00 무휴게 → 480분, 야간가산 41,280원
+  ---
+  duration_ms: 3.684774
+  type: 'test'
+  ...
+# Subtest: T05 연장: 09:00~19:00 휴게 60분 → 연장 5,160원
+ok 5 - T05 연장: 09:00~19:00 휴게 60분 → 연장 5,160원
+  ---
+  duration_ms: 2.588033
+  type: 'test'
+  ...
+# Subtest: T06 공휴일: 성탄절 8시간 근무 → 휴일가산 41,280원, 유급휴일 미확정
+ok 6 - T06 공휴일: 성탄절 8시간 근무 → 휴일가산 41,280원, 유급휴일 미확정
+  ---
+  duration_ms: 1.659942
+  type: 'test'
+  ...
+# Subtest: T07 소정근로 4주 및 개근: 주 20시간 → 주휴 41,280원
+ok 7 - T07 소정근로 4주 및 개근: 주 20시간 → 주휴 41,280원
+  ---
+  duration_ms: 3.944817
+  type: 'test'
+  ...
+# Subtest: T08 비교: 미가입 보험·세금 0원, 입금 80,000원 → 차이 2,560원
+ok 8 - T08 비교: 미가입 보험·세금 0원, 입금 80,000원 → 차이 2,560원
+  ---
+  duration_ms: 1.481097
+  type: 'test'
+  ...
+# Subtest: T09 정보 부족: 세금 미입력 → 실수령액·차이 미확정
+ok 9 - T09 정보 부족: 세금 미입력 → 실수령액·차이 미확정
+  ---
+  duration_ms: 1.667663
+  type: 'test'
+  ...
+# Subtest: T10 월 경계: 11/30 22:00~12/1 06:00 → 12월에 360분 귀속
+ok 10 - T10 월 경계: 11/30 22:00~12/1 06:00 → 12월에 360분 귀속
+  ---
+  duration_ms: 1.783715
+  type: 'test'
+  ...
+1..10
+# tests 10
+# suites 0
+# pass 10
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 148.698384
